@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>DevCalc</title>
+</head>
+<body class="bg-[#007BFF] flex justify-center items-center min-h-screen">
+    <div class="calculator-container bg-[#ffffff] shadow-md rounded-md p-auto m-auto h-64 w-48 ">
+        <input type="text" class="calculator-display w-full bg-gray-100 text-right text-2xl font-bold mb-3 p-3 rounded-md focus:outline-none " disabled>
+            <div class="calculator-key grid grid-cols-4 gap-3 p-2">
+                <button class="btn-operator bg-yellow-400 hover:bg-yellow-500 rounded-md text-gras-800">+</button>
+                <button class="btn-operator bg-yellow-400 hover:bg-yellow-500 rounded-md text-gras-800">-</button>
+                <button class="btn-operator bg-yellow-400 hover:bg-yellow-500 rounded-md text-gras-800">*</button>
+                <button class="btn-operator bg-yellow-400 hover:bg-yellow-500 rounded-md text-gras-800">/</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">7</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">8</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">9</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">4</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">5</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">6</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">1</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">2</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">3</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">0</button>
+                <button class="btn-number bg-blue-200 hover:bg-blue-300 text-gras-800 rounded-md">.</button>
+                <button class="btn-clear bg-red-500 hover:bg-red-500 text-white rounded-md">C</button>
+                <button class="btn-equal bg-green-400 hover:bg-green-500 col-span-2 rounded-md ">=</button>
+                
+            </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
